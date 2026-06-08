@@ -7,7 +7,7 @@ await page.locator("textarea[name='q']").type("automation");
 const list=await page.locator("div[id='Alh6id'] ul li span").all();
 for(let element of list)
 {
- const text=await element.textContext();
+ const text=await element.textContent();
     
     if(text.includes("testing"))
     {
